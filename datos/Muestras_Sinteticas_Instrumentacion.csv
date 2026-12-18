@@ -1,0 +1,125 @@
+﻿sensor,origen,ensayo,condicion_nominal,entrada_nominal,unidad_entrada,lectura_simulada,unidad_lectura,sentido,repeticion,tiempo_s,v_adc_simulado,v_turb_prelimitador_teorico
+pH,SIMULADO,barrido,4.1,4.1,pH,4.13,pH,ascendente,1,,2.362125,
+pH,SIMULADO,barrido,7.1,7.1,pH,7.12,pH,ascendente,1,,1.672375,
+pH,SIMULADO,barrido,8.1,8.1,pH,8.05,pH,ascendente,1,,1.457750,
+pH,SIMULADO,barrido,8.1,8.1,pH,8.12,pH,descendente,1,,1.441625,
+pH,SIMULADO,barrido,7.1,7.1,pH,7.13,pH,descendente,1,,1.670000,
+pH,SIMULADO,barrido,4.1,4.1,pH,4.16,pH,descendente,1,,2.355250,
+pH,SIMULADO,barrido,4.1,4.1,pH,4.15,pH,ascendente,2,,2.357625,
+pH,SIMULADO,barrido,7.1,7.1,pH,7.07,pH,ascendente,2,,1.683875,
+pH,SIMULADO,barrido,8.1,8.1,pH,8.06,pH,ascendente,2,,1.455375,
+pH,SIMULADO,barrido,8.1,8.1,pH,8.10,pH,descendente,2,,1.446250,
+pH,SIMULADO,barrido,7.1,7.1,pH,7.13,pH,descendente,2,,1.670000,
+pH,SIMULADO,barrido,4.1,4.1,pH,4.15,pH,descendente,2,,2.357625,
+pH,SIMULADO,barrido,4.1,4.1,pH,4.13,pH,ascendente,3,,2.362125,
+pH,SIMULADO,barrido,7.1,7.1,pH,7.11,pH,ascendente,3,,1.674625,
+pH,SIMULADO,barrido,8.1,8.1,pH,8.06,pH,ascendente,3,,1.455375,
+pH,SIMULADO,barrido,8.1,8.1,pH,8.08,pH,descendente,3,,1.450875,
+pH,SIMULADO,barrido,7.1,7.1,pH,7.15,pH,descendente,3,,1.665375,
+pH,SIMULADO,barrido,4.1,4.1,pH,4.16,pH,descendente,3,,2.355250,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.12,pH,constante,,0,1.672375,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.10,pH,constante,,10,1.676875,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.12,pH,constante,,20,1.672375,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.13,pH,constante,,30,1.670000,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.13,pH,constante,,40,1.670000,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.11,pH,constante,,50,1.674625,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.14,pH,constante,,60,1.667750,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.16,pH,constante,,70,1.663125,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.15,pH,constante,,80,1.665375,
+pH,SIMULADO,estabilidad,7.1,7.1,pH,7.14,pH,constante,,90,1.667750,
+Temperatura,SIMULADO,barrido,20,20,°C,20.1,°C,ascendente,1,,0.733375,
+Temperatura,SIMULADO,barrido,30,30,°C,30.2,°C,ascendente,1,,1.051500,
+Temperatura,SIMULADO,barrido,40,40,°C,40.2,°C,ascendente,1,,1.365500,
+Temperatura,SIMULADO,barrido,50,50,°C,50.3,°C,ascendente,1,,1.681625,
+Temperatura,SIMULADO,barrido,50,50,°C,50.6,°C,descendente,1,,1.691000,
+Temperatura,SIMULADO,barrido,40,40,°C,40.2,°C,descendente,1,,1.365500,
+Temperatura,SIMULADO,barrido,30,30,°C,30.5,°C,descendente,1,,1.060875,
+Temperatura,SIMULADO,barrido,20,20,°C,20.2,°C,descendente,1,,0.736625,
+Temperatura,SIMULADO,barrido,20,20,°C,20.1,°C,ascendente,2,,0.733375,
+Temperatura,SIMULADO,barrido,30,30,°C,30.1,°C,ascendente,2,,1.048375,
+Temperatura,SIMULADO,barrido,40,40,°C,40.0,°C,ascendente,2,,1.359250,
+Temperatura,SIMULADO,barrido,50,50,°C,50.3,°C,ascendente,2,,1.681625,
+Temperatura,SIMULADO,barrido,50,50,°C,50.6,°C,descendente,2,,1.691000,
+Temperatura,SIMULADO,barrido,40,40,°C,40.3,°C,descendente,2,,1.368625,
+Temperatura,SIMULADO,barrido,30,30,°C,30.4,°C,descendente,2,,1.057750,
+Temperatura,SIMULADO,barrido,20,20,°C,20.2,°C,descendente,2,,0.736625,
+Temperatura,SIMULADO,barrido,20,20,°C,20.1,°C,ascendente,3,,0.733375,
+Temperatura,SIMULADO,barrido,30,30,°C,30.1,°C,ascendente,3,,1.048375,
+Temperatura,SIMULADO,barrido,40,40,°C,40.0,°C,ascendente,3,,1.359250,
+Temperatura,SIMULADO,barrido,50,50,°C,50.3,°C,ascendente,3,,1.681625,
+Temperatura,SIMULADO,barrido,50,50,°C,50.6,°C,descendente,3,,1.691000,
+Temperatura,SIMULADO,barrido,40,40,°C,40.4,°C,descendente,3,,1.371750,
+Temperatura,SIMULADO,barrido,30,30,°C,30.5,°C,descendente,3,,1.060875,
+Temperatura,SIMULADO,barrido,20,20,°C,20.4,°C,descendente,3,,0.742875,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.4,°C,constante,,0,1.057750,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.3,°C,constante,,10,1.054625,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.4,°C,constante,,20,1.057750,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.3,°C,constante,,30,1.054625,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.3,°C,constante,,40,1.054625,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.3,°C,constante,,50,1.054625,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.5,°C,constante,,60,1.060875,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.4,°C,constante,,70,1.057750,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.3,°C,constante,,80,1.054625,
+Temperatura,SIMULADO,estabilidad,30,30,°C,30.4,°C,constante,,90,1.057750,
+Turbidez,SIMULADO,barrido,Agua limpia,,,2.910,V sensor,ascendente,1,,,4.332000
+Turbidez,SIMULADO,barrido,Agua con café,,,2.200,V sensor,ascendente,1,,,1.705000
+Turbidez,SIMULADO,barrido,Sensor tapado,,,0.037,V sensor,ascendente,1,,,-6.298100
+Turbidez,SIMULADO,barrido,Sensor tapado,,,0.034,V sensor,descendente,1,,,-6.309200
+Turbidez,SIMULADO,barrido,Agua con café,,,2.246,V sensor,descendente,1,,,1.875200
+Turbidez,SIMULADO,barrido,Agua limpia,,,2.945,V sensor,descendente,1,,,4.461500
+Turbidez,SIMULADO,barrido,Agua limpia,,,2.940,V sensor,ascendente,2,,,4.443000
+Turbidez,SIMULADO,barrido,Agua con café,,,2.190,V sensor,ascendente,2,,,1.668000
+Turbidez,SIMULADO,barrido,Sensor tapado,,,0.036,V sensor,ascendente,2,,,-6.301800
+Turbidez,SIMULADO,barrido,Sensor tapado,,,0.039,V sensor,descendente,2,,,-6.290700
+Turbidez,SIMULADO,barrido,Agua con café,,,2.200,V sensor,descendente,2,,,1.705000
+Turbidez,SIMULADO,barrido,Agua limpia,,,2.947,V sensor,descendente,2,,,4.468900
+Turbidez,SIMULADO,barrido,Agua limpia,,,2.907,V sensor,ascendente,3,,,4.320900
+Turbidez,SIMULADO,barrido,Agua con café,,,2.200,V sensor,ascendente,3,,,1.705000
+Turbidez,SIMULADO,barrido,Sensor tapado,,,0.039,V sensor,ascendente,3,,,-6.290700
+Turbidez,SIMULADO,barrido,Sensor tapado,,,0.040,V sensor,descendente,3,,,-6.287000
+Turbidez,SIMULADO,barrido,Agua con café,,,2.236,V sensor,descendente,3,,,1.838200
+Turbidez,SIMULADO,barrido,Agua limpia,,,2.952,V sensor,descendente,3,,,4.487400
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.221,V sensor,constante,,0,,1.782700
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.207,V sensor,constante,,10,,1.730900
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.215,V sensor,constante,,20,,1.760500
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.209,V sensor,constante,,30,,1.738300
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.203,V sensor,constante,,40,,1.716100
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.225,V sensor,constante,,50,,1.797500
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.218,V sensor,constante,,60,,1.771600
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.208,V sensor,constante,,70,,1.734600
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.227,V sensor,constante,,80,,1.804900
+Turbidez,SIMULADO,estabilidad,Agua con café,,,2.219,V sensor,constante,,90,,1.775300
+Conductividad,SIMULADO,barrido,0.00,0,g/L,0.198,V ADC,ascendente,1,,0.198000,
+Conductividad,SIMULADO,barrido,0.25,0.25,g/L,0.765,V ADC,ascendente,1,,0.765000,
+Conductividad,SIMULADO,barrido,0.50,0.5,g/L,1.142,V ADC,ascendente,1,,1.142000,
+Conductividad,SIMULADO,barrido,1.00,1,g/L,1.679,V ADC,ascendente,1,,1.679000,
+Conductividad,SIMULADO,barrido,1.00,1,g/L,1.712,V ADC,descendente,1,,1.712000,
+Conductividad,SIMULADO,barrido,0.50,0.5,g/L,1.174,V ADC,descendente,1,,1.174000,
+Conductividad,SIMULADO,barrido,0.25,0.25,g/L,0.762,V ADC,descendente,1,,0.762000,
+Conductividad,SIMULADO,barrido,0.00,0,g/L,0.209,V ADC,descendente,1,,0.209000,
+Conductividad,SIMULADO,barrido,0.00,0,g/L,0.210,V ADC,ascendente,2,,0.210000,
+Conductividad,SIMULADO,barrido,0.25,0.25,g/L,0.761,V ADC,ascendente,2,,0.761000,
+Conductividad,SIMULADO,barrido,0.50,0.5,g/L,1.106,V ADC,ascendente,2,,1.106000,
+Conductividad,SIMULADO,barrido,1.00,1,g/L,1.681,V ADC,ascendente,2,,1.681000,
+Conductividad,SIMULADO,barrido,1.00,1,g/L,1.683,V ADC,descendente,2,,1.683000,
+Conductividad,SIMULADO,barrido,0.50,0.5,g/L,1.147,V ADC,descendente,2,,1.147000,
+Conductividad,SIMULADO,barrido,0.25,0.25,g/L,0.764,V ADC,descendente,2,,0.764000,
+Conductividad,SIMULADO,barrido,0.00,0,g/L,0.217,V ADC,descendente,2,,0.217000,
+Conductividad,SIMULADO,barrido,0.00,0,g/L,0.197,V ADC,ascendente,3,,0.197000,
+Conductividad,SIMULADO,barrido,0.25,0.25,g/L,0.763,V ADC,ascendente,3,,0.763000,
+Conductividad,SIMULADO,barrido,0.50,0.5,g/L,1.095,V ADC,ascendente,3,,1.095000,
+Conductividad,SIMULADO,barrido,1.00,1,g/L,1.672,V ADC,ascendente,3,,1.672000,
+Conductividad,SIMULADO,barrido,1.00,1,g/L,1.723,V ADC,descendente,3,,1.723000,
+Conductividad,SIMULADO,barrido,0.50,0.5,g/L,1.124,V ADC,descendente,3,,1.124000,
+Conductividad,SIMULADO,barrido,0.25,0.25,g/L,0.778,V ADC,descendente,3,,0.778000,
+Conductividad,SIMULADO,barrido,0.00,0,g/L,0.208,V ADC,descendente,3,,0.208000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.135,V ADC,constante,,0,1.135000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.136,V ADC,constante,,10,1.136000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.138,V ADC,constante,,20,1.138000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.141,V ADC,constante,,30,1.141000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.148,V ADC,constante,,40,1.148000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.139,V ADC,constante,,50,1.139000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.131,V ADC,constante,,60,1.131000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.165,V ADC,constante,,70,1.165000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.163,V ADC,constante,,80,1.163000,
+Conductividad,SIMULADO,estabilidad,0.50,0.5,g/L,1.149,V ADC,constante,,90,1.149000,
