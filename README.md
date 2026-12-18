@@ -24,8 +24,8 @@ transmisión de información mediante comunicación WiFi
 hacia una interfaz de monitoreo en HTML.
 
 ## Objetivo
- Diseñar e implementar un instrumento electrónico multiparamétrico para 
- la evaluación de la calidad del agua de riego mediante la medición de
+ Diseñar e implementar un instrumento electrónico multiparamétrico 
+ para la evaluación de la calidad del agua de riego mediante la medición de
  temperatura, pH, conductividad eléctrica, ORP y turbidez, integrando 
  acondicionamiento analógico y adquisición de datos.
 
