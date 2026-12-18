@@ -21,7 +21,7 @@ agua destinada al riego agrícola.
 El sistema utiliza un microcontrolador ESP32 para la
 adquisición de señales provenientes de sensores y la
 transmisión de información mediante comunicación WiFi
-hacia una interfaz de monitoreo tipo SCADA.
+hacia una interfaz de monitoreo en HTML.
 
 ## Objetivos
 
