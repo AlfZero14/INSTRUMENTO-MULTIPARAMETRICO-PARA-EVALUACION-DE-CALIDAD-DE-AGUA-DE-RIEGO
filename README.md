@@ -39,7 +39,7 @@ hacia una interfaz de monitoreo en HTML.
 ## Software y herramientas
 
 - Arduino IDE
-- Visual Studio Code
 - ESP32
 - Proteus
+- KiCad 
 - GitHub
