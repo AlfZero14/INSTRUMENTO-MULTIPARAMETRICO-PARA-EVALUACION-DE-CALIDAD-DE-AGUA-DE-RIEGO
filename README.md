@@ -33,7 +33,6 @@ hacia una interfaz de monitoreo en HTML.
 ## Contenido del repositorio
 
 - Firmware: códigos de adquisición y procesamiento.
-- SCADA: interfaz de visualización y monitoreo.
 - Simulaciones: archivos de simulación electrónica.
 - Documentación: informe técnico del proyecto.
 
