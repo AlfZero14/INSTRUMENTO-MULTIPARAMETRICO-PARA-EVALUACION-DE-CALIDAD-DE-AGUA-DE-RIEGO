@@ -27,8 +27,8 @@ hacia una interfaz de monitoreo en HTML.
 
 - Adquirir las señales provenientes de los sensores.
 - Procesar y acondicionar las variables medidas.
-- Transmitir los datos mediante comunicación inalámbrica.
-- Visualizar las mediciones mediante una interfaz SCADA.
+- Transmitir los datos mediante comunicación inalámbrica mediante WIFI.
+  
 
 ## Contenido del repositorio
 
